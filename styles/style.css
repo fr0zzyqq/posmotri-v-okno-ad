@@ -137,7 +137,7 @@ ol {
   appearance: none;
   inline-size: 225px;
   min-block-size: 27px;
-  padding: 0;
+  padding-inline: 2px;
   border: 0;
   border-block: 1px solid currentColor;
   border-radius: 0;
@@ -148,7 +148,7 @@ ol {
 }
 
 .search-form__textfield::placeholder {
-  color: rgb(255 255 255 / 70%);
+  color: rgb(255 255 255 / 40%);
 }
 
 .search-form__textfield:active {
